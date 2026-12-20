@@ -1,0 +1,55 @@
+# Benchmarking asynchronous scheduling under uncertain task durations
+
+# Local development notes, handoffs and agent instructions
+AGENTS.md
+AGENTS.override.md
+PROGRESS.md
+HANDOFF.md
+CLAUDE.md
+GEMINI.md
+.agents/
+.codex/
+.claude/
+.cursor/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+!.env.*.example
+/configs/local/
+/secrets/
+
+# Python environments, caches and build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Generated run data. Keep small curated fixtures in tests/fixtures/.
+# Publish selected summaries under reports/ with their run identifiers.
+/results/
+/runs/
+/artifacts/
+/logs/
+/.cache/
+/data/cache/
+/data/downloads/
+*.log
+
+# Local editor and operating system files
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,3 @@
+[submodule "benchmarks/rap"]
+	path = benchmarks/rap
+	url = https://github.com/jiayizx/async-planning.git
